@@ -1,0 +1,10 @@
+[
+  {
+    "local": "..\\Source\bin\\Release\\CecRemote.dll",
+    "dest": "%Plugins%\\process\\CECRemote.dll"
+  },
+  {
+    "local": "InputDeviceMappings\\CECRemote.xml",
+    "dest": "%Base%\\defaults\\InputDeviceMappings\\CECRemote.xml"
+  }
+]

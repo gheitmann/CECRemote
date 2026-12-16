@@ -1,0 +1,6 @@
+[
+  {
+    "local": "stage/CecRemote.dll",
+    "dest": "%Plugins%/process/CECRemote.dll"
+  }
+]

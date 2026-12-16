@@ -1,0 +1,18 @@
+[
+  {
+    "local": "..\\Source\bin\\Release\\CecRemote.dll",
+    "dest": "%Plugins%\\process\\CECRemote.dll"
+  },
+  {
+    "local": "InputDeviceMappings\\CECRemote.xml",
+    "dest": "%Base%\\defaults\\InputDeviceMappings\\CECRemote.xml"
+  },
+  {
+    "local": "..\\Externald\\LibCecSharp.dll",
+    "dest": "%Plugins%\\process\\LibCecSharp\\LibCecSharp.dll"
+  },
+  {
+    "local": "..\\Externald\\cec.dll",
+    "dest": "%Plugins%\\process\\LibCecSharp\\cec.dll"
+  }
+]

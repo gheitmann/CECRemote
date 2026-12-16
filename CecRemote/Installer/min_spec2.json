@@ -1,0 +1,10 @@
+[
+  {
+    "local": "stage/CecRemote.dll",
+    "dest": "%Plugins%/process/CECRemote.dll"
+  },
+  {
+    "local": "stage/InputDeviceMappings/CECRemote.xml",
+    "dest": "%Base%/defaults/InputDeviceMappings/CECRemote.xml"
+  }
+]
