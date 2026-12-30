@@ -23,10 +23,15 @@ copy ..\External\x64\cec.dll ..\Source\bin\Release\
 FOR /F "tokens=*" %%i IN ('..\..\MPE\Tools\sigcheck.exe /accepteula /nobanner /n "..\Source\bin\Release\CECRemote.dll"') DO (SET version=%%i)
 
 :: Temp xmp2 file
-copy CECRemote.xmp2 CECRemoteTemp.xmp2
+copy /Y CECRemote.xmp2 CECRemoteTemp.xmp2
 
 :: Build MPE1
 "%PROGS%\Team MediaPortal\MediaPortal\MPEMaker.exe" CECRemoteTemp.xmp2 /B /V=%version% /UpdateXML
 
+:: Stage outputs for artifact upload
+IF NOT EXIST ..\Release MD ..\Release
+MOVE /Y "CECRemote-*.mpe1" ..\Release\ >NUL
+IF EXIST "CECRemote_update.xml" COPY /Y "CECRemote_update.xml" ..\Release\CECRemote.xml >NUL
+
 :: Cleanup
-del CECRemoteTemp.xmp2
+del /Q CECRemoteTemp.xmp2
