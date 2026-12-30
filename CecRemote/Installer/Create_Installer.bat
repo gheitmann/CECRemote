@@ -20,7 +20,7 @@ echo Copy x64 Cec library...
 copy ..\External\x64\cec.dll ..\Source\bin\Release\
 
 :: Get version from DLL
-FOR /F "tokens=*" %%i IN ('Tools\sigcheck.exe /accepteula /nobanner /n "..\Source\bin\Release\CECRemote.dll"') DO (SET version=%%i)
+FOR /F "tokens=*" %%i IN ('..\..\MPE\Tools\sigcheck.exe /accepteula /nobanner /n "..\Source\bin\Release\CECRemote.dll"') DO (SET version=%%i)
 
 :: Temp xmp2 file
 copy CECRemote.xmp2 CECRemoteTemp.xmp2
