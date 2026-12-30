@@ -119,8 +119,8 @@ jobs:
 
       - name: Clear Build folder
         run: |
-          del /F /Q *.mpe1
-        working-directory: ${{ github.workspace }}\CecRemote\Release
+          if exist "CecRemote\Release" del /F /Q "CecRemote\Release\*.mpe1"
+        working-directory: ${{ github.workspace }}
         shell: cmd
 
       - name: Get MPE1 Version
