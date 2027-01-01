@@ -1,5 +1,13 @@
 # CECRemote
 
+## Original project
+
+- Original repository: https://github.com/andrewjswan/CECRemote
+- Original author(s): ajs, Tuomas, Springfield
+- Licence: GNU General Public License v3.0 (see LICENSE).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 HDMI-CEC remote control process plugin for MediaPortal 1.39 using libCEC (Pulse-Eight USB-CEC adapter).
 
 ## Package
